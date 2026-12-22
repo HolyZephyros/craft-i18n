@@ -241,6 +241,7 @@
 	Clear Recent Footage
 	Clear Recent Presets
 	Clear Recent Projects
+	Clear Recently Used
 	Clear list
 	Click a key to see its commands.
 	Click adds a point (½ height = no change)
@@ -763,6 +764,7 @@
 	Liquify
 	Load Effect Plug-in...
 	Load Plug-ins Through Helper...
+	Localize Network Footage
 	Lock Aspect Ratio
 	Lock Aspect Ratio to {}
 	Lock Markers
@@ -860,6 +862,8 @@
 	My Custom RGB...
 	NAME
 	Nested sequences
+	Network Footage
+	Network Footage Locations
 	New Comp from Selection
 	New Comp from Selection...
 	New Composition
@@ -941,6 +945,7 @@
 	Only one project can be opened per drop; skipped {} more
 	Only this layer uses this solid.
 	Opacity...
+	Open Auto-Save
 	Open Composition
 	Open Demo Project
 	Open Last Saved Project
@@ -1106,6 +1111,7 @@
 	Refine Edge Tool
 	Refine Hard Matte
 	Refine Soft Matte
+	Refresh List
 	Region of Interest
 	Relink Missing Footage...
 	Reload Footage
