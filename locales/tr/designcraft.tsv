@@ -977,7 +977,7 @@
 	Gutter:	Sütun Aralığı:
 	Gyoudori:	Gyoudori:
 	H&J Violations	Heceleme ve Yaslama İhlalleri
-	H:	Y:
+	H:	Yük.:
 	Hair Space	Çok İnce Boşluk
 	Hanging Type:	Sarkıtma Türü:
 	Hard Kinsoku	Sert Kinsoku
@@ -2440,7 +2440,7 @@
 	Window/Utilities	Pencere/Yardımcı Araçlar
 	Wipe	Silme
 	With Shortcut	Kısayollu
-	With a Change Format and nothing in Change to, the found text stays and is only formatted	Değiştirilecek Biçim ile Yeni Değer boş bırakıldığında bulunan metin kalır ve yalnızca biçimlendirilir
+	With a Change Format and nothing in Change to, the found text stays and is only formatted	Bir Değiştirilecek Biçim varken Şuna değiştir boşsa, bulunan metin kalır ve yalnızca biçimlendirilir
 	With a Find Format, only text that has it is found; with nothing in Find what, all text that has it	Aranan Biçim ile yalnızca bu biçime sahip metin bulunur; Aranan boş bırakıldığında bu biçime sahip tüm metinler bulunur
 	Word	Sözcük
 	Word Spacing:	Sözcük Aralığı:
