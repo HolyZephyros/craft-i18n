@@ -561,7 +561,7 @@
 	Padding	Dolgu
 	Paint	Boya
 	Paint Cage	Boya Kafesi
-	Paint Skew Correction	Eğrilik Düzeltmesi Boya
+	Paint Skew Correction	Çarpıklık Düzeltmesini Boya
 	Paint chips	Boya dökülmeleri
 	Paint layer	Boya katmanı
 	Paint on the mesh to edit the layer content.	Katman içeriğini düzenlemek için ağın üzerine boyayın.
@@ -632,7 +632,7 @@
 	Relative to Ray Distances	Işın Mesafelerine Göre
 	Relative to the bounding box diagonal.	Sınırlayıcı kutu köşegenine göre.
 	Remove Cage	Kafesi Kaldır
-	Remove Skew Correction	Eğiklik Düzeltmesini Kaldır
+	Remove Skew Correction	Çarpıklık Düzeltmeyi Kaldır
 	Remove channel	Kanalı kaldır
 	Remove effect	Efekti kaldır
 	Remove last	Sonuncuyu kaldır
@@ -642,7 +642,7 @@
 	Remove point	Noktayı kaldır
 	Remove resolution override	Çözünürlük geçersiz kılmasını kaldır
 	Remove resource	Kaynağı kaldır
-	Remove skew correction	Eğiklik düzeltmesini kaldır
+	Remove skew correction	Çarpıklık düzeltmeyi kaldır
 	Remove the shortcut	Kısayolu kaldır
 	Remove this output	Bu çıktıyı kaldır
 	Remove unused resources...	Kullanılmayan kaynakları kaldır...
@@ -1331,10 +1331,10 @@
 	Size mode	Boyut modu
 	Size random X	Rastgele boyut X
 	Size random Y	Rastgele boyut Y
-	Skew Correction applies once a high poly mesh is loaded.	Eğrilik Düzeltme, yüksek poligonlu bir ağ yüklendiğinde uygulanır.
-	Skew Correction is not available while the low poly mesh is used as the high poly mesh.	Düşük poligonlu ağ yüksek poligonlu ağ olarak kullanılırken Eğrilik Düzeltme kullanılamaz.
-	Skew Correction needs Average Normals turned on in the cage settings.	Eğrilik Düzeltme, kafes ayarlarında Normalleri Ortala seçeneğinin açık olmasını gerektirir.
-	Skew Correction needs a distance-based cage: a custom cage file sets the ray directions itself.	Eğrilik Düzeltme mesafe tabanlı bir kafes gerektirir: özel kafes dosyası ışın yönlerini kendisi belirler.
+	Skew Correction applies once a high poly mesh is loaded.	Çarpıklık Düzeltme, yüksek poligonlu bir ağ yüklendiğinde uygulanır.
+	Skew Correction is not available while the low poly mesh is used as the high poly mesh.	Düşük poligonlu ağ yüksek poligonlu ağ olarak kullanılırken Çarpıklık Düzeltme kullanılamaz.
+	Skew Correction needs Average Normals turned on in the cage settings.	Çarpıklık Düzeltme, kafes ayarlarında Normalleri Ortala seçeneğinin açık olmasını gerektirir.
+	Skew Correction needs a distance-based cage: a custom cage file sets the ray directions itself.	Çarpıklık Düzeltme mesafe tabanlı bir kafes gerektirir: özel kafes dosyası ışın yönlerini kendisi belirler.
 	Slub silk	Şantuk ipek
 	Smart mask saved to {path}	Akıllı maske şuraya kaydedildi: {path}
 	Smooth fur	Pürüzsüz kürk

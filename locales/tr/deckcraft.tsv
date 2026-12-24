@@ -148,7 +148,7 @@
 	Bullets	Madde İşaretleri
 	Bullets and Numbering	Madde İşaretleri ve Numaralandırma
 	Bullets and Numbering…	Madde İşaretleri ve Numaralandırma…
-	By	Hazırlayan
+	By	Miktar
 	Camera capture is not available yet	Kamera yakalama henüz kullanılamıyor
 	Capitalize Each Word	Her Sözcüğü Büyük Harfle Başlat
 	Capitalize first letter of sentences	Cümlelerin ilk harfini büyük yap
@@ -253,18 +253,18 @@
 	Custom Slide Show	Özel Slayt Gösterisi
 	Custom character:	Özel karakter:
 	Custom width	Özel genişlik
-	Custom\nShow	Özel\\nGösteri
+	Custom\nShow	Özel\nGösteri
 	Customize Colors…	Renkleri Özelleştir…
 	Customize Fonts…	Yazı Tiplerini Özelleştir…
 	Customize Quick Access Toolbar	Hızlı Erişim Araç Çubuğunu Özelleştir
 	Dark Mode	Koyu Mod
 	Dark appearance	Koyu görünüm
-	Dark\nMode	Koyu\\nMod
+	Dark\nMode	Koyu\nMod
 	Dash	Kesik Çizgi
 	Dash Dot	Kesik Nokta
 	Dashes	Kesik Çizgiler
 	Date & Time	Tarih ve Saat
-	Date &\nTime	Tarih ve\\nSaat
+	Date &\nTime	Tarih ve\nSaat
 	Date and time	Tarih ve saat
 	Decimal	Ondalık
 	Decimal Tab	Ondalık Sekme
@@ -296,7 +296,7 @@
 	Delete cropped areas of pictures	Resimlerin kırpılan alanlarını sil
 	Demote	Düzeyi Düşür
 	Design	Tasarım
-	Design\nIdeas	Tasarım\\nFikirleri
+	Design\nIdeas	Tasarım\nFikirleri
 	Diagram	Diyagram
 	Diagram Design	Diyagram Tasarımı
 	Diagram Styles	Diyagram Stilleri
@@ -331,10 +331,10 @@
 	Edit SmartArt Text	SmartArt Metnini Düzenle
 	Edit Text	Metni Düzenle
 	Edit the data: first row = series names, first column = categories.	Verileri düzenleyin: ilk satır = seri adları, ilk sütun = kategoriler.
-	Edit\nData	Verileri\\nDüzenle
-	Edit\nShape	Şekli\\nDüzenle
+	Edit\nData	Verileri\nDüzenle
+	Edit\nShape	Şekli\nDüzenle
 	Effect Options	Efekt Seçenekleri
-	Effect\nOptions	Efekt\\nSeçenekleri
+	Effect\nOptions	Efekt\nSeçenekleri
 	Email Address	E-posta Adresi
 	Email address:	E-posta adresi:
 	End	Bitiş
@@ -342,13 +342,13 @@
 	End Show	Gösteriyi Bitir
 	End of slide show	Slayt gösterisinin sonu
 	End trim (s):	Bitiş kırpma (sn):
-	End\nReview	İncelemeyi\\nBitir
+	End\nReview	İncelemeyi\nBitir
 	English (United Kingdom)	İngilizce (Birleşik Krallık)
 	English (United States)	İngilizce (Amerika Birleşik Devletleri)
 	Enter a zoom percent	Yakınlaştırma yüzdesi girin
 	Equation	Denklem
 	Exactly	Tam
-	Exit Edit Points	Noktaları Düzenlemeden Çık
+	Exit Edit Points	Nokta Düzenlemesinden Çık
 	Export the presentation as:	Sunuyu şu biçimde dışa aktar:
 	Exported {name}	{name} dışa aktarıldı
 	Extra Large (1920 px wide)	Çok Büyük (1920 piksel genişlik)
@@ -363,7 +363,7 @@
 	Fit slide to current window	Slaydı geçerli pencereye sığdır
 	Fit to Window	Pencereye Sığdır
 	Fit to slide	Slayda sığdır
-	Fit to\nWindow	Pencereye\\nSığdır
+	Fit to\nWindow	Pencereye\nSığdır
 	Flood	Sel
 	Follow Path	Yolu İzle
 	Font Color	Yazı Tipi Rengi

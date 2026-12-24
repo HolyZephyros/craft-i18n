@@ -1019,7 +1019,7 @@
 	Redid {action}	{action} yinelendi
 	Regular expression	Düzenli ifade
 	Release	Bırakma
-	Releases	Bırakmalar
+	Releases	Sürümler
 	Reload Plug-ins	Eklentileri Yeniden Yükle
 	Remove All Hints	Tüm İpuçlarını Kaldır
 	Remove Bone	Kemiği Kaldır
@@ -1667,7 +1667,7 @@
 @plural	The first {n} row|The first {n} rows	İlk {n} satır|İlk {n} satır
 @plural	a stream looping over its {n}-frame span|a stream looping over its {n}-frame span	{n} karelik aralığı boyunca döngü yapan bir akış|{n} karelik aralığı boyunca döngü yapan bir akış
 @plural	a stream, within its {n}-frame span|a stream, within its {n}-frame span	{n} karelik aralığı içinde bir akış|{n} karelik aralığı içinde bir akış
-@plural	looping to the end of the movie, {n} frame on|looping to the end of the movie, {n} frames on	filmin sonuna kadar döngüde, {n} kare açık|filmin sonuna kadar döngüde, {n} kare açık
+@plural	looping to the end of the movie, {n} frame on|looping to the end of the movie, {n} frames on	filmin sonuna kadar döngüde, {n} kare daha|filmin sonuna kadar döngüde, {n} kare daha
 @plural	on {n} layer|on {n} layers	{n} katmanda|{n} katmanda
 @plural	played {n} time|played {n} times	{n} kez oynatıldı|{n} kez oynatıldı
 @plural	used {n} time|used {n} times	{n} kez kullanıldı|{n} kez kullanıldı
