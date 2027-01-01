@@ -9,11 +9,13 @@
 	2048 px
 	256 px
 	2D View
+	2D view
 	32 bits float
 	32 bits per channel float (HDR)
 	3D pan limit (mesh radii)
 	3D pan speed
 	3D View
+	3D view
 	3D view state
 	512 px
 	8 bits
@@ -115,6 +117,7 @@
 	Cloth
 	Coat
 	Color sampler: click the image to place it
+	Color space
 	color space
 	Common
 	Community (Discord)
@@ -165,7 +168,7 @@
 	Division
 	Documentation
 	Documentation...
-	Dot Product
+	Dot product
 	Double-click a node to show it here
 	Downloaded
 	Draw the UV layout of the 3D view's mesh over the image
@@ -225,7 +228,9 @@
 	full size
 	Function
 	function
+	Function Graph
 	Function graph
+	Function nodes
 	function nodes
 	Function of
 	Fuzz
@@ -337,6 +342,7 @@
 	Normal orientation
 	Normalize
 	Not
+	Not available yet
 	not available yet
 	Not equal
 	Not saved:
@@ -441,9 +447,9 @@
 	Rounded cube
 	Rounded cylinder
 	Rusty metal
-	Sample Color
+	Sample color
 	Sample count
-	Sample Gray
+	Sample gray
 	Samplers
 	Samples
 	Samples per pixel side
@@ -511,6 +517,7 @@
 	Swizzle
 	Tab key shows the node search
 	Tangent
+function	Tangent
 	Technical requirements...
 	Tessellation
 	Tessellation + Displacement
