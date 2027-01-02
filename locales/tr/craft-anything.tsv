@@ -34,7 +34,7 @@
 	Add to a running build	Süren bir derlemeye ekle
 	Add Visual Studio's C++ tools	Visual Studio'nun C++ araçlarını ekle
 	Added {n} picture(s). The builder uses them from your next change.	{n} görsel eklendi. Oluşturucu bunları bir sonraki değişikliğinizden itibaren kullanır.
-	Adds a Raw tab to the Advanced console: everything each AI is sent and sends back, as it happens, with secrets hidden. It's kept in memory on this computer and never sent anywhere.	Gelişmiş konsola bir Ham sekmesi ekler: her yapay zekâya gönderilen ve geri dönen her şey, gizli bilgiler saklanarak anlık olarak görünür. Bu bilgisayarda bellekte tutulur ve hiçbir yere gönderilmez.
+	Adds a Raw tab to the Advanced console: everything each AI is sent and sends back, as it happens, with secrets hidden. It's kept in memory on this computer and never sent anywhere.	Gelişmiş konsola bir Ham sekmesi ekler: her yapay zekâya gönderilen ve geri dönen her şey, gizli bilgiler gizlenerek anlık olarak görünür. Bu bilgisayarda bellekte tutulur ve hiçbir yere gönderilmez.
 	Adds its decompiler to Deep mode. Craft Anything can download and set it up for you.	Tersine derleyicisini Derin moda ekler. Craft Anything bunu sizin için indirip kurabilir.
 	After the study, this AI takes the game's own files out for the builder. For everything you make, like Extracts in Settings → AI.	İncelemeden sonra bu yapay zekâ, oyunun kendi dosyalarını oluşturucu için çıkarır. Ayarlar → Yapay Zekâ bölümündeki Çıkarma gibi, yaptığınız her şey için geçerlidir.
 	Agent	Ajan
@@ -65,15 +65,15 @@
 	Attach pictures or videos	Görsel veya video ekle
 	Attach pictures or videos (or drop them here; paste pictures)	Görsel veya video ekle (veya buraya bırakın; görselleri yapıştırabilirsiniz)
 	Attached: {what}	Ekli: {what}
-	Auto: building tools only below a 64k window, every tool from there.	Otomatik: 64k pencerenin altında yalnızca oluşturma araçları, 64k ve üzerinde tüm araçlar.
+	Auto: building tools only below a 64k window, every tool from there.	Otomatik: 64k pencerenin altında yalnızca derleme araçları, 64k ve üzerinde tüm araçlar.
 	Auto: every tool, as this AI is a paid service.	Otomatik: Bu yapay zekâ ücretli bir hizmet olduğundan tüm araçlar.
 	Best guess	En iyi tahmin
 	Best guess: a reasonable reading, but not proven.	En iyi tahmin: makul bir yorum, ancak kanıtlanmamış.
-	Build	Oluştur
+	Build	Derle
 	Builder for a new run: {name}	Yeni çalıştırma için oluşturucu: {name}
 	Builder's questions:	Oluşturucunun soruları:
 	Builder's tools	Oluşturucunun araçları
-	Building	Oluşturuluyor
+	Building	Derleniyor
 	Building needs a coding agent on this computer (Claude Code, Codex or Gemini CLI: install one and sign in to it once in its own window). Many sign in with your own subscription, so no API key is needed. Or add an AI with an API key. Craft Anything never sees your account.	Derleme yapmak için bu bilgisayarda bir kodlama ajanı gerekir (Claude Code, Codex veya Gemini CLI: birini yükleyin ve kendi penceresinde bir kez oturum açın). Çoğu kendi aboneliğinizle oturum açtığından API anahtarı gerekmez. Ya da API anahtarlı bir yapay zekâ ekleyin. Craft Anything hesabınızı asla görmez.
 	Building needs a coding agent such as Claude Code, or an AI with an API key.	Derleme yapmak için Claude Code gibi bir kodlama ajanı veya API anahtarlı bir yapay zekâ gerekir.
 	Builds	Derlemeler
@@ -152,8 +152,8 @@
 	from the builder's own memory of the build	oluşturucunun derlemeye dair kendi belleğinden
 	From your request:	İsteğinizden:
 	Game engines	Oyun motorları
-	Get Ghidra for Deep mode	Derin mod için Ghidra edin
-	Get Ghidra {version}	Ghidra {version} sürümünü edin
+	Get Ghidra for Deep mode	Derin mod için Ghidra'yı edinin
+	Get Ghidra {version}	Ghidra {version} sürümünü edinin
 	Ghidra is ready. Deep mode uses it from now on.	Ghidra hazır. Derin mod bundan sonra onu kullanacak.
 	Ghidra isn't installed, so the built-in decompiler stands in. Get it in Settings → Engines.	Ghidra yüklü olmadığından yerine yerleşik tersine derleyici kullanılıyor. Ayarlar → Motorlar bölümünden edinin.
 	Ghidra isn't on this computer yet, so the built-in decompiler stands in.	Ghidra henüz bu bilgisayarda olmadığından yerine yerleşik tersine derleyici kullanılıyor.
@@ -350,7 +350,7 @@
 	Waiting: the builder reads these at its next step. Up arrow to edit the last.	Bekliyor: Oluşturucu bunları bir sonraki adımında okur. Sonuncusunu düzenlemek için yukarı oka basın.
 	We didn't find an AI on this computer yet	Bu bilgisayarda henüz bir yapay zekâ bulamadık
 	Websites: every page must give its controls a name, its pictures an alt attribute and say its language, even where the original doesn't. A floor, not an accessibility audit.	Web siteleri: Özgün sitede olmasa bile her sayfa denetimlerine bir ad, görsellerine bir alt niteliği vermeli ve dilini belirtmelidir. Bu bir erişilebilirlik denetimi değil, bir alt sınırdır.
-	What an AI is sent and sends back shows here as it happens: messages, tool calls with their JSON, tool results and summaries. Secrets are hidden. It stays on this computer.	Bir yapay zekâya gönderilen ve geri dönen her şey burada anlık olarak görünür: mesajlar, JSON verileriyle araç çağrıları, araç sonuçları ve özetler. Gizli bilgiler saklanır. Her şey bu bilgisayarda kalır.
+	What an AI is sent and sends back shows here as it happens: messages, tool calls with their JSON, tool results and summaries. Secrets are hidden. It stays on this computer.	Bir yapay zekâya gönderilen ve geri dönen her şey burada anlık olarak görünür: mesajlar, JSON verileriyle araç çağrıları, araç sonuçları ve özetler. Gizli bilgiler gizlenir. Her şey bu bilgisayarda kalır.
 	What happened in this build	Bu derlemede neler oldu
 	What the builder may do without asking you, in this project.	Oluşturucunun bu projede size sormadan yapabilecekleri.
 	What tools find is saved here; nothing runs again to show it.	Araçların buldukları buraya kaydedilir; göstermek için hiçbir şey yeniden çalıştırılmaz.
