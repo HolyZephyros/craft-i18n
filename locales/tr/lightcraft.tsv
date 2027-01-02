@@ -154,7 +154,7 @@
 	A blank template keeps the original names.	Boş bir şablon özgün adları korur.
 	a cast shadow (opacity, offset, radius, angle), and a backdrop colour with an optional colour wash (a gradient from a	düşen gölge (opaklık, kaydırma, yarıçap, açı) ve isteğe bağlı renk geçişi içeren bir arka plan rengi (bir
 	A change that can't be saved to disk (full or unplugged drive) is no longer silent: the command reports	Diske kaydedilemeyen bir değişiklik (dolu veya bağlantısı kesilmiş sürücü) artık sessiz kalmıyor: komut
-	A crop a hair wide (or of no size), set by an agent or read from a sidecar, no longer crashes or hangs the	Bir aracı tarafından ayarlanan veya yardımcı dosyadan (sidecar) okunan kıl payı fazla geniş (ya da boyutsuz) bir kırpma artık
+	A crop a hair wide (or of no size), set by an agent or read from a sidecar, no longer crashes or hangs the	Bir aracı tarafından ayarlanan veya yardımcı dosyadan (sidecar) okunan yalnızca bir kıl kadar geniş (ya da boyutsuz) bir kırpma artık
 	A crop of no size (from an agent or a sidecar) no longer gives the Detail view a photo of no size to lay out	Boyutsuz bir kırpma (bir aracıdan veya yardımcı dosyadan gelen), Ayrıntı görünümüne artık yerleşimi yapılacak boyutsuz bir fotoğraf vermiyor
 	A crop of no size with healing spots or masks no longer crashes the render: samples outside the picture read its	Düzeltme noktaları veya maskeler içeren boyutsuz bir kırpma artık işlemeyi çökertmiyor: resim dışındaki örnekler onun
 	A crop ratio no longer flips to the photo's orientation (issue #2253): after X turns the crop portrait, picking	Kırpma oranı artık fotoğrafın yönüne göre ters dönmüyor (sorun #2253): X tuşu kırpmayı dikey yaptıktan sonra
@@ -417,7 +417,7 @@
 	as it changes, without polling.	yoklama yapmadan değiştikçe.
 	As Shot	Çekildiği Gibi
 	As shot	Çekildiği gibi
-	As Shot temperature and tint as its photos, and changing the white balance no longer turns it green. Sony ARW	Çekildiği Gibi sıcaklık ve renk tonuyla açılıyor ve beyaz dengesini değiştirmek artık görüntüyü yeşile çevirmiyor. Sony ARW
+	As Shot temperature and tint as its photos, and changing the white balance no longer turns it green. Sony ARW	Çekildiği Gibi sıcaklık ve tonlamayla açılıyor ve beyaz dengesini değiştirmek artık görüntüyü yeşile çevirmiyor. Sony ARW
 	ASCII (an umlaut, a curly apostrophe, a dash), about every name the folder does not list. Names it does list are	ASCII (bir umlaut, kıvrımlı kesme işareti, tire), klasörün listelemediği hemen her ad hakkında. Listelediği adlar ise
 	Ask me	Bana sor
 	Ask me lists your recent libraries at launch. Holding Alt (Option on a Mac) as the window appears asks once.	Bana sor, başlangıçta son kullandığınız kitaplıkları listeler. Pencere görünürken Alt (Mac'te Option) tuşunu basılı tutmak bir kez sorar.
@@ -647,7 +647,7 @@
 	changing the photo. Click or drag the slider again to adjust it with the vertical wheel; keyboard arrow	fotoğrafı değiştirme. Dikey tekerlekle ayarlamak için kaydırıcıya tekrar tıklayın veya sürükleyin; klavye ok
 	channel or MCP, a merge preview path or `lightcraft-cli render IMG.jpg -o IMG.jpg` is refused with a clear	kanal veya MCP, bir birleştirme önizleme yolu ya da `lightcraft-cli render IMG.jpg -o IMG.jpg` komutu açık bir
 	channels came out shifted and the denoised photo was wrong without any error. Vulkan was not affected.	kanallar kaymış olarak çıktı ve gürültüsü azaltılan fotoğraf herhangi bir hata olmadan hatalıydı. Vulkan bundan etkilenmedi.
-	Characters not allowed in file names (/ \\ : * ? " < > |) become -; an existing name gets -1, -2….	Dosya adlarında izin verilmeyen karakterler (/ \\\\ : * ? " < > |) - karakterine dönüşür; var olan bir ad -1, -2… alır.
+	Characters not allowed in file names (/ \\ : * ? " < > |) become -; an existing name gets -1, -2….	Dosya adlarında izin verilmeyen karakterler (/ \\ : * ? " < > |) - karakterine dönüşür; var olan bir ad -1, -2… alır.
 	Charcoal	Karakalem
 	Check All	Tümünü İşaretle
 	Check for Updates…	Güncellemeleri Denetle…
@@ -965,10 +965,10 @@
 	Delete Red Eye Correction	Kırmızı Göz Düzeltmesini Sil
 	Delete Slideshow Template	Slayt Gösterisi Şablonunu Sil
 	Delete Spot	Lekeyi Sil
-	Delete the effect preset “{name}”?	“{name}” efekt ön ayarı silinsin mi?
+	Delete the effect preset “{name}”?	“{name}” efekt hazır ayarı silinsin mi?
 	Delete the keyword “{name}”?	“{name}” anahtar sözcüğü silinsin mi?
 	Delete them	Onları sil
-	Delete these {n} effect presets?	Bu {n} efekt ön ayarı silinsin mi?
+	Delete these {n} effect presets?	Bu {n} efekt hazır ayarı silinsin mi?
 	Delete Version	Sürümü Sil
 	Delete {n} Photos	{n} fotoğrafı sil
 	Delete “{current}”	“{current}” öğesini sil
@@ -2463,14 +2463,19 @@
 	portrait crop.	dikey kırpma.
 	Prepare AI Masks	Yapay Zeka Maskelerini Hazırla
 	preserving RAW editing & full-resolution export instead of using embedded JPEG previews.	gömülü JPEG önizlemeleri kullanmak yerine RAW düzenlemeyi ve tam çözünürlüklü dışa aktarmayı koruyarak.
+	Preset	Hazır Ayar
+	Preset Manager	Hazır Ayar Yöneticisi
 	Preset name	Hazır ayar adı
 	preset pickers in Import and Settings ▸ Import scroll the same way.	İçe Aktar ve Ayarlar → İçe Aktar içindeki hazır ayar seçicileri aynı şekilde kaydırılır.
+	Preset:	Hazır Ayar:
 	Preset: {name}	Hazır Ayar: {name}
+	Presets	Hazır Ayarlar
 	Presets & Profiles	Hazır Ayarlar ve Profiller
 	Presets (Shift+P)	Hazır Ayarlar (Shift+P)
 	Presets and profiles	Hazır ayarlar ve profiller
 	Presets ▾	Hazır Ayarlar ⌄
 	presets.json) stays responsive. Every command used to re-serialize the whole list to see whether it had changed	presets.json) yanıt vermeye devam eder. Her komut, değişip değişmediğini görmek için tüm listeyi yeniden serileştiriyordu
+	Presets:	Hazır Ayarlar:
 	press the new keys (Esc cancels), × removes it, ↺ restores the original, Reset All undoes every change. A key that	yeni tuşlara basın (Esc iptal eder), × kaldırır, ↺ orijinalini geri yükler, Tümünü Sıfırla tüm değişiklikleri geri alır. Bir tuş
 	Prevent G-SYNC/FreeSync flicker (applies at next launch)	G-SYNC/FreeSync titremesini önle (sonraki başlatmada uygulanır)
 	Preview Build Progress	Önizleme Oluşturma İlerlemesi
@@ -2825,6 +2830,7 @@
 	Save Point Curve Preset	Nokta Eğrisi Hazır Ayarını Kaydet
 	Save Point Curve…	Nokta Eğrisini Kaydet…
 	Save preset	Hazır ayarı kaydet
+	Save Preset…	Hazır Ayarı Kaydet…
 	Save Print Template	Yazdırma Şablonunu Kaydet
 	Save Slideshow Template	Slayt Gösterisi Şablonunu Kaydet
 	Save the current settings as a template of your own; right-click it to update it with the current settings, rename,	Geçerli ayarları kendi şablonunuz olarak kaydedin; geçerli ayarlarla güncellemek, yeniden adlandırmak için sağ tıklayın,
@@ -3024,7 +3030,7 @@
 	Showing {n} of {}	{n} / {} gösteriliyor
 	shown still takes it out of the view.	gösterilen yine de onu görünümden çıkarır.
 	Shows	Gösterir
-	shows and as in Lightroom, and Tint values in Lightroom XMP sidecars now render as they do there. A custom Tint	gösterdiği ve Lightroom'daki gibi olur; Lightroom XMP yan dosyalarındaki Renk Tonu değerleri de artık oradaki gibi işlenir. Özel bir Renk Tonu
+	shows and as in Lightroom, and Tint values in Lightroom XMP sidecars now render as they do there. A custom Tint	gösterdiği ve Lightroom'daki gibi olur; Lightroom XMP yan dosyalarındaki Tonlama değerleri de artık oradaki gibi işlenir. Özel bir Tonlama
 	shows only a little of come out closer to the camera's JPEG.	yalnızca az bir kısmını gösterdiği, kameranın JPEG'ine daha yakın çıkar.
 	shows the label's dot before its photo count. Agents use `folder.label` (`path`, `label`); `library.folders`	etiketin noktasını fotoğraf sayısından önce gösterir. Aracılar `folder.label` (`path`, `label`) kullanır; `library.folders`
 	Shows the model's terms, then downloads {} from {host}, installs it and starts using it. Nothing else is sent.	Modelin koşullarını gösterir, ardından {host} üzerinden {} indirir, yükler ve kullanmaya başlar. Başka hiçbir şey gönderilmez.
