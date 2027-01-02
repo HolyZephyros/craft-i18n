@@ -351,7 +351,7 @@
 	Basics	Temeller
 	Beat Analysis	Vuruş Analizi
 	Beat Detective	Vuruş Dedektifi
-	beat(s) at	vuruş, ölçü:
+	beat(s) at	vuruş, konum:
 	BED	BED
 	BF-76	BF-76
 	Big Counter	Büyük Sayaç
@@ -394,7 +394,7 @@
 @msg	cannot create `{id}`	`{id}` oluşturulamıyor
 	Cannot import: {}	İçe aktarılamıyor: {}
 	Cannot play: “{name}” is not running. Use Reconnect audio device in Setup › Playback Engine.	Çalınamıyor: “{name}” çalışmıyor. Kurulum › Çalma Motoru içinden Ses aygıtını yeniden bağla seçeneğini kullanın.
-	Cannot record: no MIDI input device is connected (Setup > Playback Engine lists them)	Kayıt yapılamıyor: bağlı MIDI giriş aygıtı yok (Kurulum > Oynatma Motoru altında listelenir)
+	Cannot record: no MIDI input device is connected (Setup > Playback Engine lists them)	Kayıt yapılamıyor: bağlı MIDI giriş aygıtı yok (Kurulum > Çalma Motoru altında listelenir)
 	Cannot record: the audio engine has not finished the previous record pass yet (is the audio device running?)	Kayıt yapılamıyor: ses motoru önceki kayıt geçişini henüz tamamlamadı (ses aygıtı çalışıyor mu?)
 	Cannot record: {err}	Kayıt yapılamıyor: {err}
 	Cannot record: “{name}” is not running. Use Reconnect audio device in Setup › Playback Engine.	Kayıt yapılamıyor: “{name}” çalışmıyor. Kurulum › Çalma Motoru içinden Ses aygıtını yeniden bağla seçeneğini kullanın.
@@ -416,13 +416,13 @@
 	Change Sound Libraries Location	Ses Kütüphaneleri Konumunu Değiştir
 	Change Timeline to Match Edit	Zaman Çizelgesini Düzenlemeyle Eşleştir
 	Change Track Width	Parça Genişliğini Değiştir
-	change velocity	tuş şiddetini değiştir
-	Change Velocity...	Vuruş Hızını Değiştir...
+	change velocity	tuş hızını değiştir
+	Change Velocity...	Tuş Hızını Değiştir...
 	Channel format	Kanal biçimi
 	Channel Name	Kanal Adı
 	Channel Strip	Kanal Şeridi
 	Check for Updates…	Güncellemeleri Denetle…
-	Check the audio device, then use Reconnect audio device in Setup › Playback Engine.	Ses aygıtını kontrol edin, ardından Kurulum › Oynatma Motoru içindeki Ses aygıtını yeniden bağla seçeneğini kullanın.
+	Check the audio device, then use Reconnect audio device in Setup › Playback Engine.	Ses aygıtını kontrol edin, ardından Kurulum › Çalma Motoru içindeki Ses aygıtını yeniden bağla seçeneğini kullanın.
 	Check the disk, then record again.	Diski kontrol edin, ardından tekrar kayıt yapın.
 	Checks loaded media only, not files on disk, signal levels, plugins or routing.	Yalnızca yüklenmiş medyayı denetler; diskteki dosyaları, sinyal düzeylerini, eklentileri veya yönlendirmeyi denetlemez.
 	Choose the app's light or dark appearance, or follow the system setting.	Uygulamanın açık veya koyu görünümünü seçin ya da sistem ayarını izleyin.
@@ -481,7 +481,7 @@
 	Close All Workspaces	Tüm Çalışma Alanlarını Kapat
 	Close folder	Klasörü kapat
 	Close Plugin Editor	Eklenti Düzenleyicisini Kapat
-	Close Session	Oturumu Kapat
+	Close Session	Oturum Dosyasını Kapat
 	Close Window	Pencereyi Kapat
 	Close “{name}” without saving?	“{name}” kaydedilmeden kapatılsın mı?
 	Closed Hat Decay	Kapalı Hi-Hat Sönümü
@@ -649,7 +649,7 @@
 	Download failed: {}	İndirme başarısız oldu: {}
 	Downmix to Surrounds	Çevresel Kanallara İndirge
 	Drag to change the tempo (Shift: fine steps), or click to type it	Tempoyu değiştirmek için sürükleyin (Shift: ince adımlar) veya yazmak için tıklayın
-	Drive	Sürüş
+	Drive	Drive
 	Drop an audio file here	Buraya bir ses dosyası bırakın
 	Drop an audio file on this window	Bu pencereye bir ses dosyası bırakın
 	Dropped Video Frame Indicator	Atlanan Video Karesi Göstergesi
@@ -845,7 +845,7 @@
 	High Gain	Yüksek Kazanç
 	Highest	En Yüksek
 	Highest Key	En Yüksek Tuş
-	Highest Velocity	En Yüksek Hız
+	Highest Velocity	En Yüksek Tuş Hızı
 	HMF Freq	YOF Frek
 	HMF Gain	YOF Kazanç
 	HMF Q	YOF Q
@@ -938,7 +938,7 @@
 	K-20	K-20
 	Keep Most Recent Session Backups	En Son Oturum Yedeklerini Koru
 	Keep Unused Folders on Session Close	Oturum Kapatıldığında Kullanılmayan Klasörleri Koru
-	Key	Anahtar
+	Key	Ton
 	Key Signature	Ton İşareti
 	Key Signature Staff	Ton İşareti Dizeği
 	Key Tracking	Tuş Takibi
@@ -1026,7 +1026,7 @@
 	Lower Gain	Alt Kazanç
 	Lower Solo	Alt Solo
 	Lowest Key	En Düşük Tuş
-	Lowest Velocity	En Düşük Hız
+	Lowest Velocity	En Düşük Tuş Hızı
 	LP Freq	AG Frek
 	LP Q	AG Q
 	LPF	AGF
@@ -1098,7 +1098,7 @@
 	Middle C	Orta Do
 	MIDI	MIDI
 	midi	midi
-	MIDI / Score Editor Display	MIDI / Nota Düzenleyici Görünümü
+	MIDI / Score Editor Display	MIDI / Partisyon Düzenleyici Görünümü
 	MIDI Beat Clock	MIDI Vuruş Saati
 	MIDI Beat Clock...	MIDI Vuruş Saati...
 	MIDI Controls	MIDI Denetimleri
@@ -1154,9 +1154,9 @@
 	Mix blocks follow the device callback at the session sample rate, up to 512 samples. Larger callbacks are handled in multiple blocks.	Miks blokları, oturum örnekleme hızında en fazla 512 örneğe kadar aygıt geri çağrısını izler. Daha büyük geri çağrılar birden fazla blokta işlenir.
 	Mix group	Miks grubu
 	Mix in Separate Window	Ayrı Pencerede Miks
-	Mix Window Follows Banking	Karıştırıcı Penceresi Banka Geçişlerini Takip Eder
-	Mix Window Follows Selection	Karıştırıcı Penceresi Seçimi Takip Eder
-	Mix Window View	Karıştırıcı Penceresi Görünümü
+	Mix Window Follows Banking	Miks Penceresi Banka Geçişlerini Takip Eder
+	Mix Window Follows Selection	Miks Penceresi Seçimi Takip Eder
+	Mix Window View	Miks Penceresi Görünümü
 	Mix Window Views	Miks Penceresi Görünümleri
 	Mixing	Karıştırma
 	Mod Delay	Mod Gecikme
@@ -1306,7 +1306,7 @@
 	Notation view of the MIDI clip; edit notes in the MIDI Editor or Event List.	MIDI klibinin nota görünümü; notaları MIDI Düzenleyici veya Olay Listesi'nde düzenleyin.
 	Note	Nota
 	Note Display	Nota Görünümü
-	Note velocity	Nota vuruş hızı
+	Note velocity	Nota tuş hızı
 	notes	notalar
 	nothing is selected	hiçbir şey seçili değil
 @msg	nothing to clear: pass `clips` or `sources`, or select them in the Clip List	temizlenecek bir şey yok: `clips` veya `sources` iletin ya da bunları Klip Listesi'nde seçin
@@ -1336,10 +1336,10 @@
 @msg	only instrument tracks have a sampler	yalnızca enstrüman parçalarında örnekleyici bulunur
 @msg	only instrument tracks have an instrument	yalnızca enstrüman parçalarında enstrüman bulunur
 	Open folder	Klasörü aç
-	Open Hat Decay	Açık Zil Sönüm
+	Open Hat Decay	Açık Hi-Hat Sönümü
 	Open Plugin Editor	Eklenti Düzenleyiciyi Aç
-	Open Session	Oturum Aç
-	Open Session...	Oturum Aç...
+	Open Session	Oturum Dosyası Aç
+	Open Session...	Oturum Dosyası Aç...
 	Open Unresourced DSP Plugins as Native	Kaynağı Yetersiz DSP Eklentilerini Yerel Olarak Aç
 	Open/Close Folder	Klasörü Aç/Kapat
 	opened on first record or monitor	ilk kayıt veya izlemede açılır
@@ -1412,7 +1412,7 @@
 	Play/Stop	Çal/Durdur
 	Playback Engine	Çalma Motoru
 	Playback Engine...	Çalma Motoru...
-	Playback stopped: {cause} {then}	Oynatma durduruldu: {cause} {then}
+	Playback stopped: {cause} {then}	Çalma durduruldu: {cause} {then}
 	Playback stopped: {cause}. {then}	Çalma durduruldu: {cause}. {then}
 	Playlists	Çalma Listeleri
 	Plugin Automation	Eklenti Otomasyonu
@@ -1484,7 +1484,7 @@
 	Receive Solos	Soloları Al
 	recently	yakın zamanda
 	Reconnect audio device	Ses aygıtını yeniden bağla
-	Reconnect it, then use Reconnect audio device in Setup › Playback Engine.	Yeniden bağlayın, ardından Kurulum › Oynatma Motoru içindeki Ses aygıtını yeniden bağla seçeneğini kullanın.
+	Reconnect it, then use Reconnect audio device in Setup › Playback Engine.	Yeniden bağlayın, ardından Kurulum › Çalma Motoru içindeki Ses aygıtını yeniden bağla seçeneğini kullanın.
 	Record	Kayıt
 	Record (F12 or Cmd+Space)	Kayıt (F12 veya Cmd+Space)
 	Record Enable	Kaydı Etkinleştir
@@ -1527,7 +1527,7 @@
 	Remove from Folder	Klasörden Kaldır
 	Remove Insert	Insert'ü Kaldır
 	Remove Pitch Shift	Perde Kaydırmayı Kaldır
-	Remove Range Selection after Opening a MIDI or Score Editor	Bir MIDI veya Nota Düzenleyici Açtıktan Sonra Aralık Seçimini Kaldır
+	Remove Range Selection after Opening a MIDI or Score Editor	Bir MIDI veya Partisyon Düzenleyici Açtıktan Sonra Aralık Seçimini Kaldır
 	Remove Range Selection after Zooming In	Yakınlaştırdıktan Sonra Aralık Seçimini Kaldır
 	Remove Send	Gönderimi Kaldır
 	Remove send	Göndermeyi kaldır
@@ -1616,7 +1616,7 @@
 	Scene And Take	Sahne ve Çekim
 	Sci-Fi	Sci-Fi
 	Score composer	Partisyon bestecisi
-	Score Editor	Nota Düzenleyici
+	Score Editor	Partisyon Düzenleyici
 	Score Setup	Partisyon Kurulumu
 	Score Setup...	Partisyon Kurulumu...
 	Score title	Partisyon başlığı
@@ -1624,9 +1624,9 @@
 	score too large: over {} bytes	partisyon çok büyük: {} baytın üzerinde
 	Scroll Into View	Görünüme Kaydır
 	Scroll Timeline	Zaman Çizelgesini Kaydır
-	Scroll to Track Banks Controllers	Parçaya Kaydırma Denetleyicileri Bankalar
+	Scroll to Track Banks Controllers	Parçaya Kaydırma, Denetleyicileri İlgili Bankaya Geçirir
 	Scroll to Track...	Parçaya Kaydır...
-	Scrubber	Tarayıcı
+	Scrubber	Tarama Aracı
 	Search buses…	Veri yollarında ara…
 	Search commands…	Komut ara…
 	Search inputs…	Girişlerde ara…
@@ -1729,7 +1729,7 @@
 	Set Tempo	Tempoyu Ayarla
 	Set the session tempo from the beats	Oturum temposunu vuruşlardan ayarla
 	Set UI State	Arayüz Durumunu Ayarla
-	Set velocity, timing or duration above 0.	Hız, zamanlama veya süreyi 0'ın üzerinde ayarlayın.
+	Set velocity, timing or duration above 0.	Tuş hızı, zamanlama veya süreyi 0'ın üzerinde ayarlayın.
 	Set Video Start	Video Başlangıcını Ayarla
 	Set Volume	Ses Düzeyini Ayarla
 	Set Zoom	Yakınlaştırmayı Ayarla
@@ -1738,8 +1738,8 @@
 	Shift (seconds)	Kaydırma (saniye)
 	Shift...	Kaydır...
 	Show / Hide...	Göster / Gizle...
-	Show Dashboard After Closing a Session	Oturum Kapatıldıktan Sonra Panoyu Göster
-	Show Dashboard Window at Startup	Başlangıçta Pano Penceresini Göster
+	Show Dashboard After Closing a Session	Oturum Kapatıldıktan Sonra Kontrol Panelini Göster
+	Show Dashboard Window at Startup	Başlangıçta Kontrol Paneli Penceresini Göster
 	Show Edit and Mix at once, e.g. one per monitor	Düzenleme ve Miksi aynı anda göster (ör. her monitörde bir tane)
 	Show Grid Lines	Izgara Çizgilerini Göster
 	Show grid lines	Izgara çizgilerini göster
@@ -1813,13 +1813,13 @@
 	Splice	Uç Uca Ekle
 	Split into Mono	Monoya Böl
 @msg	split would copy too much audio	bölme işlemi çok fazla ses kopyalayacak
-	SPOT	NOKTA
+	SPOT	KONUMLANDIR
 	Spot	Konumlandır
 	Spot mode ({fkey}); Shift-click adds Snap to Grid	Konumlandırma modu ({fkey}); Shift-tıklama Izgaraya Yaslamayı ekler
 	Spot to where it was recorded	Kaydedildiği konuma yerleştir
 	Spread	Yayılım
 	Standard VCA Logic for Group Attributes	Grup Öznitelikleri için Standart VCA Mantığı
-	Start	Başlat
+	Start	Başlangıç
 	Start (ticks)	Başlangıç (tik)
 	start bpm 	başlangıç bpm 
 	Start Collaboration...	İş Birliği Başlat...
@@ -1886,7 +1886,7 @@
 @msg	that playlist is already active	bu çalma listesi zaten etkin
 	The audio engine did not answer when the pass ended: the last MIDI notes played may be missing from the take	Geçiş sona erdiğinde ses motoru yanıt vermedi: çalınan son MIDI notaları çekimde eksik olabilir
 	the audio engine hit an internal error (see the log)	ses motoru dahili bir hatayla karşılaştı (günlüğe bakın)
-	The audio settings were changed outside this window; your unapplied changes were replaced.	Ses ayarları bu pencere dışında değiştirildi; uygulanmamış değişiklikleriniz yenilendi.
+	The audio settings were changed outside this window; your unapplied changes were replaced.	Ses ayarları bu pencere dışında değiştirildi; uygulanmamış değişikliklerinizin yerini bu ayarlar aldı.
 	the clip "{name}"	"{name}" klibi
 @msg	the clip has no clip effects	klipte klip efekti yok
 @msg	the clip is locked	klip kilitli
@@ -2085,8 +2085,8 @@
 @msg	use F+FF, e.g. 12+08	F+FF kullanın, örn. 12+08
 	Use F11 for Wait for Note	Nota Bekleme için F11 Kullan
 	Use MIDI to Tap Tempo	Tempo Vuruşu için MIDI Kullan
-	Use Reconnect audio device in Setup › Playback Engine, or restart SoundCraft.	Kurulum › Oynatma Motoru içindeki Ses aygıtını yeniden bağla seçeneğini kullanın veya SoundCraft'ı yeniden başlatın.
-	Use Reconnect audio device in Setup › Playback Engine.	Kurulum › Oynatma Motoru içindeki Ses aygıtını yeniden bağla seçeneğini kullanın.
+	Use Reconnect audio device in Setup › Playback Engine, or restart SoundCraft.	Kurulum › Çalma Motoru içindeki Ses aygıtını yeniden bağla seçeneğini kullanın veya SoundCraft'ı yeniden başlatın.
+	Use Reconnect audio device in Setup › Playback Engine.	Kurulum › Çalma Motoru içindeki Ses aygıtını yeniden bağla seçeneğini kullanın.
 	Use Separate Play and Stop Keys	Ayrı Çal ve Durdur Tuşları Kullan
 	User Media and Settings Location	Kullanıcı Ortamı ve Ayarlar Konumu
 	User presets need the desktop app.	Kullanıcı ön ayarları için masaüstü uygulaması gerekir.
@@ -2100,7 +2100,7 @@
 	Vel −10	Hız −10
 	Velocity	Tuş Hızı
 	Velocity +	Tuş Hızı +
-	Velocity Sens	Hız Duyarlılığı
+	Velocity Sens	Tuş Hızı Duyarlılığı
 	VENUE Channel Names as Track Names	VENUE Kanal Adlarını Parça Adı Olarak Kullan
 	Version {}	Sürüm {}
 	Vertical MIDI Zoom	Dikey MIDI Yakınlaştırma
@@ -2165,7 +2165,7 @@
 	{name} ({n})	{name} ({n})
 	{name} clip preview	{name} klip önizlemesi
 	{name} loaded into the sampler	{name} örnekleyiciye yüklendi
-	{name} on {track} put out invalid audio, so it is bypassed until playback stops or starts again.	{track} parçasındaki {name} geçersiz ses çıkışı verdiğinden oynatma durdurulana veya yeniden başlatılana kadar baypas edildi.
+	{name} on {track} put out invalid audio, so it is bypassed until playback stops or starts again.	{track} parçasındaki {name} geçersiz ses çıkışı verdiğinden çalma durdurulana veya yeniden başlatılana kadar baypas edildi.
 	{name} send level	{name} gönderim düzeyi
 	{name} · Send {letter}	{name} · Gönderim {letter}
 @msg	{name}: file is too large to import	{name}: dosya içe aktarılmak için çok büyük
