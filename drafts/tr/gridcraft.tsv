@@ -428,7 +428,6 @@ Format Cells	Fill
 	Format cells that are (value):
 	Format cells that contain a date occurring:
 	Format cells that contain the text:
-	Format Cells|Fill
 	Format Cells…
 	Format Chart Area…
 	Format Chart pane
@@ -503,7 +502,6 @@ Options	General
 	Header (&L left, &C center, &R right; &P page, &N pages, &D date, &A sheet):
 	Header (in):
 	Header Margin
-	Header Menu|Insert
 	Heading 1
 	Heading 2
 	Heading 3
@@ -724,8 +722,6 @@ Tab	Insert
 	only one infix operator per group
 	Open Hyperlink
 	Operation
-	Options|General
-	Options|Save
 	Order
 Page Layout	Orientation
 	Orientation (degrees)
@@ -740,7 +736,6 @@ Page Layout	Orientation
 	Page Break Preview
 	Page Breaks
 	Page Layout
-	Page Layout|Orientation
 	Page Number
 	Page order
 	Page Setup
@@ -916,7 +911,6 @@ Options	Save
 	Sheet\nName
 	Sheet\nRight-to-Left
 	Sheet Name
-	Sheet Options|View
 	Sheet Right-to-Left
 	Sheet structure is locked: sheets can't be added, moved, renamed or deleted.
 	Sheets
@@ -960,7 +954,6 @@ Options	Save
 	Sort Descending
 	Sort On
 	Sort Z to A
-	Sort|Column
 	Source:
 	Space
 	Sparklines
@@ -1008,7 +1001,6 @@ Options	Save
 	Table Design
 	Table Styles
 	Tabular
-	Tab|Insert
 	Text\nBox
 	Text Box
 	Text length

@@ -77,7 +77,7 @@
 	Accounting	Muhasebe
 	Accounting Number Format	Muhasebe Sayı Biçimi
 	Action	Eylem
-	Action\nJournal	İşlem\nGünlüğü
+	Action\nJournal	Eylem\nGünlüğü
 	Action Journal	Eylem Günlüğü
 Paste Special	Add	Topla
 	Add Chart\nElement	Grafik Öğesi\nEkle
@@ -88,8 +88,8 @@ Paste Special	Add	Topla
 	Add or Remove Selection	Seçim Ekle veya Kaldır
 	Add subtotal to (columns, e.g. C,D):	Alt toplam eklenecek sütunlar (ör. C,D):
 	Add-in and Automation	Eklenti ve Otomasyon
-	Agent\nControl	Ajan\nKontrolü
-	Agent Control	Aracı Denetimi
+	Agent\nControl	Ajan\nDenetimi
+	Agent Control	Ajan Denetimi
 	Aggregate duplicates using	Yinelenenleri birleştirme yöntemi
 	Align with Page Margins	Sayfa Kenar Boşluklarıyla Hizala
 	All Borders	Tüm Kenarlıklar
@@ -227,7 +227,7 @@ Text to Columns	Comma	Virgül
 	Comment:	Açıklama:
 	Comments	Açıklamalar
 	Comments and notes (C)	Açıklamalar ve notlar (C)
-	Comments pane	Yorumlar bölmesi
+	Comments pane	Açıklamalar bölmesi
 	Compact	Kompakt
 	Conditional\nFormatting	Koşullu\nBiçimlendirme
 	Conditional formats	Koşullu biçimler
@@ -303,7 +303,7 @@ Text to Columns	Comma	Virgül
 	Delete\nChart	Grafiği\nSil
 	Delete Cells…	Hücreleri Sil…
 	Delete chart	Grafiği sil
-	Delete Comment	Yorumu Sil
+	Delete Comment	Açıklamayı Sil
 	Delete Level	Düzeyi Sil
 	Delete rows	Satır sil
 	Delete Sheet	Sayfayı Sil
@@ -449,7 +449,6 @@ Format Cells	Fill	Dolgu
 	Format cells that are (value):	Şu değere sahip hücreleri biçimlendir:
 	Format cells that contain a date occurring:	Şu tarihe denk gelen hücreleri biçimlendir:
 	Format cells that contain the text:	Şu metni içeren hücreleri biçimlendir:
-	Format Cells|Fill	Dolgu
 	Format Cells…	Hücreleri Biçimlendir…
 	Format Chart Area…	Grafik Alanını Biçimlendir…
 	Format Chart pane	Grafik Biçimlendir bölmesi
@@ -526,7 +525,6 @@ Options	General	Genel
 	Header (&L left, &C center, &R right; &P page, &N pages, &D date, &A sheet):	Üst bilgi (&L sol, &C orta, &R sağ; &P sayfa, &N toplam sayfa, &D tarih, &A sayfa adı):
 	Header (in):	Üstbilgi (inç):
 	Header Margin	Üstbilgi Kenar Boşluğu
-	Header Menu|Insert	Ekle
 	Heading 1	Başlık 1
 	Heading 2	Başlık 2
 	Heading 3	Başlık 3
@@ -546,7 +544,7 @@ Options	General	Genel
 	Horizontal (Category) Axis Labels:	Yatay (Kategori) Eksen Etiketleri:
 	Horizontal axis title:	Yatay eksen başlığı:
 	Household Budget	Ev Bütçesi
-	How agents drive GridCraft (MCP / control channel)	Aracıların GridCraft'ı nasıl yönettiği (MCP / denetim kanalı)
+	How agents drive GridCraft (MCP / control channel)	Ajanların GridCraft'ı nasıl yönettiği (MCP / denetim kanalı)
 	Hypothesized Mean Difference:	Varsayılan Ortalama Farkı:
 	Icon Set	Simge Kümesi
 	Icon Sets	Simge Kümeleri
@@ -586,7 +584,7 @@ Tab	Insert	Ekle
 	Insert Hyperlink	Köprü Ekle
 	Insert Link	Bağlantı Ekle
 	Insert Link (⌘K)	Bağlantı Ekle (⌘K)
-	Insert New Equation...	Yeni Denklem Ekle
+	Insert New Equation...	Yeni Denklem Ekle...
 	Insert Page Break	Sayfa Sonu Ekle
 	Insert Paste	Ekleyerek Yapıştır
 	Insert rows	Satır ekle
@@ -702,7 +700,7 @@ Tab	Insert	Ekle
 	Multiple \\tag in a row	Bir satırda birden çok \\tag
 	Multiply	Çarp
 	My data has headers	Verilerim başlık içeriyor
-	My list has headers	Verilerimde üst bilgi var
+	My list has headers	Listemde başlıklar var
 	Name\nManager	Ad\nYöneticisi
 	Name Box	Ad kutusu
 	Name Manager	Ad Yöneticisi
@@ -753,8 +751,6 @@ Tab	Insert	Ekle
 	only one infix operator per group	Grup başına yalnızca bir ara işleç
 	Open Hyperlink	Köprüyü Aç
 	Operation	İşlem
-	Options|General	Genel
-	Options|Save	Kaydet
 	Order	Sıra
 	Orientation	Yönlendirme
 Page Layout	Orientation	Yönlendirme
@@ -771,7 +767,6 @@ Page Layout	Orientation	Yönlendirme
 	Page Break Preview	Sayfa Sonu Önizleme
 	Page Breaks	Sayfa Sonları
 	Page Layout	Sayfa Düzeni
-	Page Layout|Orientation	Sayfa Yönü
 	Page Number	Sayfa Numarası
 	Page order	Sayfa sırası
 	Page Setup	Sayfa Yapısı
@@ -893,7 +888,7 @@ Page Layout	Orientation	Yönlendirme
 	Row Height	Satır Yüksekliği
 	Row height (pixels):	Satır yüksekliği (piksel):
 	Row Height…	Satır Yüksekliği…
-	Run\nMacro	Makro Çalıştır
+	Run\nMacro	Makro\nÇalıştır
 	Running Total	Kümülatif Toplam
 	Sample	Örnek
 Options	Save	Kaydet
@@ -948,7 +943,6 @@ Options	Save	Kaydet
 	Sheet\nName	Sayfa\nAdı
 	Sheet\nRight-to-Left	Sayfa\nSağdan Sola
 	Sheet Name	Sayfa Adı
-	Sheet Options|View	Görünüm
 	Sheet Right-to-Left	Sayfa Sağdan Sola
 	Sheet structure is locked: sheets can't be added, moved, renamed or deleted.	Sayfa yapısı kilitli: sayfalar eklenemez, taşınamaz, yeniden adlandırılamaz veya silinemez.
 	Sheets	Sayfalar
@@ -992,7 +986,6 @@ Options	Save	Kaydet
 	Sort Descending	Azalan Sırala
 	Sort On	Sıralama Ölçütü
 	Sort Z to A	Z'den A'ya Sırala
-	Sort|Column	Sütun
 	Source:	Kaynak:
 	Space	Boşluk
 	Sparklines	Mini Grafikler
@@ -1042,7 +1035,6 @@ Options	Save	Kaydet
 	Table Design	Tablo Tasarımı
 	Table Styles	Tablo Stilleri
 	Tabular	Tablo Biçimi
-	Tab|Insert	Ekle
 	Text\nBox	Metin\nKutusu
 	Text Box	Metin Kutusu
 	Text length	Metin uzunluğu
@@ -1150,7 +1142,7 @@ Sheet Options	View	Görünüm
 	Visible cells only	Yalnızca görünür hücreler
 	Warning Text	Uyarı Metni
 	Watch\nWindow	İzleme\nPenceresi
-	Watch Window	Gözcü Penceresi
+	Watch Window	İzleme Penceresi
 	Waterfall	Şelale
 	Web	Web
 	Web Page (*.html)	Web Sayfası (*.html)
