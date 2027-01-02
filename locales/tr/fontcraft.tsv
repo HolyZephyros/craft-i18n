@@ -260,12 +260,12 @@
 	Edit text to insert glyphs	Glif eklemek için metni düzenleyin
 	Emoji	Emoji
 	End	Son
-	Ethiopic	Etiyopya
+	Ethiopic	Etiyopya Alfabesi
 	Every app that lists fonts will load them all, which can make those apps slower to start. You can deactivate them again at any time.	Yazı tiplerini listeleyen her uygulama bunların tümünü yükler; bu da o uygulamaların daha yavaş açılmasına neden olabilir. Bunları istediğiniz zaman yeniden devre dışı bırakabilirsiniz.
 	Every Craft app shares this setting. Installing fonts from Google Fonts and Noto needs it.	Tüm Craft uygulamaları bu ayarı paylaşır. Google Fonts ve Noto’dan yazı tipi yüklemek için bu ayar gereklidir.
 	Every Craft app uses the fonts in the font store. System fonts are added and removed with your system's own font tools.	Tüm Craft uygulamaları yazı tipi deposundaki yazı tiplerini kullanır. Sistem yazı tipleri, sisteminizin kendi yazı tipi araçlarıyla eklenir ve kaldırılır.
 	Every style	Tüm stiller
-	Expanded	Geniş
+	Expanded	Genişletilmiş
 	Expert forms	Uzman formları
 	Exponents and indices in mathematical formulas.	Matematiksel formüllerdeki üsler ve indisler.
 	Export Collection…	Koleksiyonu Dışa Aktar…
@@ -275,7 +275,7 @@
 	Exporting fonts: {done} of {total}…	Yazı tipleri dışa aktarılıyor: {done} / {total}…
 	Extra Bold	Ekstra Kalın
 	Extra Condensed	Ekstra Dar
-	Extra Expanded	Ekstra Geniş
+	Extra Expanded	Ekstra Genişletilmiş
 	Extra glyphs	Ek glifler
 	Extra Light	Ekstra Hafif
 	Families	Aileler
@@ -754,7 +754,7 @@
 	Search the library	Kütüphanede ara
 	Selected glyph	Seçili glif
 	Semi Condensed	Yarı Dar
-	Semi Expanded	Yarı Geniş
+	Semi Expanded	Yarı Genişletilmiş
 	Semibold	Yarı Kalın
 	Sent {pages} to {printer}.	{pages}, {printer} yazıcısına gönderildi.
 	Sentence	Cümle
@@ -957,7 +957,7 @@
 	U+{code}  glyph {gid}  ·  {count}	U+{code}  glif {gid}  ·  {count}
 	U+{code}  ·  {count}	U+{code}  ·  {count}
 	Ultra Condensed	Ultra Dar
-	Ultra Expanded	Ultra Geniş
+	Ultra Expanded	Ultra Genişletilmiş
 	Unavailable	Kullanılamıyor
 @plural	Undo can put back {n} of them.|Undo can put back {n} of them.	Geri Al, bunlardan {n} tanesini geri koyabilir.|Geri Al, bunlardan {n} tanesini geri koyabilir.
 	Undo Move to Trash	Çöp Sepeti’ne Taşımayı Geri Al
