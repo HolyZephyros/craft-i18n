@@ -79,7 +79,7 @@
 	Add Three-Point Perspective	Üç Noktalı Perspektif Ekle
 	Add to or Remove from Flip Set	Çevirme Kümesine Ekle veya Çıkar
 	Add Two-Point Perspective	İki Noktalı Perspektif Ekle
-	Add {name} to favourites	{name} ögesini favorilere ekle
+	Add {name} to favourites	{name} öğesini favorilere ekle
 	Added {n} effects	{n} efekt eklendi
 	After	Sonra
 	After, step {n}	Sonra, adım {n}
@@ -243,12 +243,12 @@
 	Delete Frame	Kareyi Sil
 	Delete frame	Kareyi sil
 	Delete Frame in All Layers	Tüm Katmanlarda Kareyi Sil
-	Delete Item	Ögeyi Sil
+	Delete Item	Öğeyi Sil
 	Delete Palette	Paleti Sil
 	Delete Peg	Pegi Sil
 	Delete Swatch	Renk Örneğini Sil
 	Delete the current layer	Geçerli katmanı sil
-	Delete {name}	{name} ögesini sil
+	Delete {name}	{name} öğesini sil
 	Detect Mouths from Sound	Sesten Ağız Şekillerini Algıla
 	Digits in frame numbers	Kare numaralarındaki basamak sayısı
 	Distance from the drawing plane for the camera: above 0 is further away, below 0 nearer	Kameraya göre çizim düzleminden uzaklık: 0’ın üstü daha uzak, 0’ın altı daha yakın
@@ -288,7 +288,7 @@
 	Dry chalk	Kuru tebeşir
 	Dry wash	Kuru yıkama
 	Duplicate Brush	Fırçayı Çoğalt
-	Duplicate clip {n} here	Klip {n} ögesini burada çoğalt
+	Duplicate clip {n} here	Klip {n} öğesini burada çoğalt
 	Duplicate Current Layer	Geçerli Katmanı Çoğalt
 	Duplicate Drawing	Çizimi Çoğalt
 	Duplicate drawing	Çizimi çoğalt
@@ -500,8 +500,8 @@
 	Insert Frame	Kare Ekle
 	Insert frame	Kare ekle
 	Insert Frame in All Layers	Tüm Katmanlara Kare Ekle
-	Insert Item	Öge Ekle
-	Insert Item Linked	Ögeyi Bağlantılı Ekle
+	Insert Item	Öğe Ekle
+	Insert Item Linked	Öğeyi Bağlantılı Ekle
 	Into	İçine
 	Invert selection	Seçimi ters çevir
 	Jitter	Titreşim
@@ -514,7 +514,7 @@
 	Keep the bottom left in place	Sol alt köşeyi yerinde tut
 	Keep the bottom right in place	Sağ alt köşeyi yerinde tut
 	Keep the centre in place	Merkezi yerinde tut
-	Keep the chosen item for other shots	Seçili ögeyi diğer çekimler için sakla
+	Keep the chosen item for other shots	Seçili öğeyi diğer çekimler için sakla
 	Keep the left side in place	Sol kenarı yerinde tut
 	Keep the outside	Dışını koru
 	Keep the right side in place	Sağ kenarı yerinde tut
@@ -581,7 +581,7 @@
 	Lock Transparency	Saydamlığı Kilitle
 	Lock transparency	Saydamlığı kilitle
 	Lock {layer}	{layer} katmanını kilitle
-	Lock {name}	{name} ögesini kilitle
+	Lock {name}	{name} öğesini kilitle
 	locked	kilitli
 	Look at	Bak
 	Loop	Döngü
@@ -623,8 +623,8 @@
 	Mouth sheet	Ağız çizelgesi
 	Mouths keyed from the sound; edit them in the exposure sheet	Ağız şekilleri sesten anahtarlandı; bunları pozlama çizelgesinde düzenleyin
 	Move / scale / rotate the selection	Seçimi taşı / ölçekle / döndür
-	Move Item Down	Ögeyi Aşağı Taşı
-	Move Item Up	Ögeyi Yukarı Taşı
+	Move Item Down	Öğeyi Aşağı Taşı
+	Move Item Up	Öğeyi Yukarı Taşı
 	Move Layer Down	Katmanı Aşağı Taşı
 	Move Layer Up	Katmanı Yukarı Taşı
 	Move the layer down	Katmanı aşağı taşı
@@ -632,8 +632,8 @@
 	Move To	Şuraya Taşı
 	Move X	Taşı X
 	Move Y	Taşı Y
-	Move {name} down	{name} ögesini aşağı taşı
-	Move {name} up	{name} ögesini yukarı taşı
+	Move {name} down	{name} öğesini aşağı taşı
+	Move {name} up	{name} öğesini yukarı taşı
 	Move, scale and turn the selection to these numbers	Seçimi bu değerlere taşı, ölçekle ve döndür
 	Moving the {kind}	Taşınan: {kind}
 	Mute clip {n}	Klip {n} sesini kapat
@@ -651,7 +651,7 @@
 	New drawings between this drawing and the next, placed along the spacing	Bu çizim ile sonraki arasına, aralığa göre yerleştirilen yeni çizimler
 	New Folder	Yeni Klasör
 	New grain every frame	Her karede yeni gren
-	New item	Yeni öge
+	New item	Yeni öğe
 	New layer above the current one	Geçerli katmanın üzerinde yeni katman
 	New name	Yeni ad
 	New Palette	Yeni Palet
@@ -674,7 +674,7 @@
 	No Colour	Renk Yok
 	No command matches	Eşleşen komut yok
 	no drawing	çizim yok
-	No drawing files yet: save an item here to use it in other shots.	Henüz çizim dosyası yok: başka çekimlerde kullanmak için bir ögeyi buraya kaydedin.
+	No drawing files yet: save an item here to use it in other shots.	Henüz çizim dosyası yok: başka çekimlerde kullanmak için bir öğeyi buraya kaydedin.
 	No drawing here to swap	Burada değiştirilecek çizim yok
 	No drawing on this frame	Bu karede çizim yok
 	No drawing on this frame to hold	Bu karede tutulacak çizim yok
@@ -748,7 +748,7 @@
 	Open Stack…	Yığını Aç…
 	Open the Demo Shot	Demo Çekimini Aç
 	Open the menu on a brush	Bir fırçanın menüsünü aç
-	Open the menu on a library item	Bir kitaplık ögesinin menüsünü aç
+	Open the menu on a library item	Bir kitaplık öğesinin menüsünü aç
 	Open the menu on a panel tab	Bir panel sekmesinin menüsünü aç
 	Open the menu on a swatch	Bir renk örneğinin menüsünü aç
 	Open the menu on the canvas to pick there	Oradan seçmek için tuvaldeki menüyü açın
@@ -891,7 +891,7 @@
 	Reload Library	Kitaplığı Yeniden Yükle
 	Remove All Rulers	Tüm Cetvelleri Kaldır
 	Remove Area	Alanı Kaldır
-	Remove clip {n}	Klip {n} ögesini kaldır
+	Remove clip {n}	Klip {n} öğesini kaldır
 	Remove clip {n} volume key	Klip {n} ses düzeyi anahtar karesini kaldır
 	Remove from Library	Kitaplıktan Kaldır
 	Remove Key	Anahtar Kareyi Kaldır
@@ -903,13 +903,13 @@
 	Remove this ruler	Bu cetveli kaldır
 	Remove this shake	Bu sarsıntıyı kaldır
 	Remove Unused Drawings	Kullanılmayan Çizimleri Kaldır
-	Remove {name}	{name} ögesini kaldır
-	Remove {name} from favourites	{name} ögesini favorilerden çıkar
+	Remove {name}	{name} öğesini kaldır
+	Remove {name} from favourites	{name} öğesini favorilerden çıkar
 	Remove {name} key	{name} anahtar karesini kaldır
 	Removed {count} unused drawings	Kullanılmayan {count} çizim kaldırıldı
 	Rename Brush…	Fırçayı Yeniden Adlandır…
-	Rename Item	Ögeyi Yeniden Adlandır
-	Rename Item…	Ögeyi Yeniden Adlandır…
+	Rename Item	Öğeyi Yeniden Adlandır
+	Rename Item…	Öğeyi Yeniden Adlandır…
 	Rename Layer	Katmanı Yeniden Adlandır
 	Rename Layer…	Katmanı Yeniden Adlandır…
 	Rename Swatch…	Renk Örneğini Yeniden Adlandır…
@@ -954,7 +954,7 @@
 	Save as Preset	Ön Ayar Olarak Kaydet
 	Save Current Brush Into	Geçerli Fırçayı Şuraya Kaydet
 	Save Drawing File…	Çizim Dosyasını Kaydet…
-	Save Item to My Drawings	Ögeyi Çizimlerim’e Kaydet
+	Save Item to My Drawings	Öğeyi Çizimlerim’e Kaydet
 	Save New Version	Yeni Sürüm Kaydet
 	Save new version	Yeni sürüm kaydet
 	Save Palette…	Paleti Kaydet…
@@ -1026,7 +1026,7 @@
 	Show {category} brushes	{category} fırçalarını göster
 	Show {layer}	{layer} katmanını göster
 	Show {name} here	Burada göster: {name}
-	Shows the item's own drawings: drawing on one changes every linked use	Ögenin kendi çizimlerini gösterir: birinin üzerine çizmek tüm bağlantılı kullanımları değiştirir
+	Shows the item's own drawings: drawing on one changes every linked use	Öğenin kendi çizimlerini gösterir: birinin üzerine çizmek tüm bağlantılı kullanımları değiştirir
 	Shrink	Daralt
 	Shrink Selection	Seçimi Daralt
 	Silence below	Şunun altı sessizlik
@@ -1063,11 +1063,11 @@
 	Sound…	Ses…
 	Spacing chart: no next drawing	Aralık grafiği: sonraki çizim yok
 	Spacing chart: {n} drawings between frames {a} and {b}	Aralık grafiği: {a} ve {b}. kareler arasında {n} çizim
-	Split clip {n} here	Klip {n} ögesini burada böl
+	Split clip {n} here	Klip {n} öğesini burada böl
 	Split opposite	Bölünmüş karşıt
 	Spray	Püskürtme
 	Spread under lines	Çizgilerin altına yay
-	Square, 24 fps	Kare, 24 fps
+	Square, 24 fps	Kare (1:1), 24 fps
 	Standard definition, 25 fps	Standart çözünürlük, 25 fps
 	Standard definition, 30 fps	Standart çözünürlük, 30 fps
 	Start	Başlangıç
@@ -1232,7 +1232,7 @@
 	{layer}, frame {frame}: {cell}	{layer}, kare {frame}: {cell}
 	{name} (missing)	{name} (eksik)
 	{name} ({n} frames)	{name} ({n} kare)
-	{name} and {n} more	{name} ve {n} öge daha
+	{name} and {n} more	{name} ve {n} öğe daha
 	{name} bar	{name} çubuğu
 	{name} curve: {count} keys	{name} eğrisi: {count} anahtar kare
 	{name} is a favourite	{name} favorilerde
