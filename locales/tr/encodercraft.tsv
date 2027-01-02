@@ -161,7 +161,7 @@
 	Clip	Klip
 	Clip Level:	Kırpma Seviyesi:
 	Clips in Sequence Order ({count})	Sekans Sırasına Göre Klipler ({count})
-	Closed Captions & Subtitles	Kapalı Altyazılar ve Altyazılar
+	Closed Captions & Subtitles	Açıklamalı Altyazılar (CC) ve Altyazılar
 	Codec Providers	Kodek Sağlayıcıları
 	Command '{command}' failed: {error}	'{command}' komutu başarısız oldu: {error}
 	Command '{command}' has no engine binding.	'{command}' komutunun motor bağlantısı yok.
@@ -574,7 +574,7 @@
 	Stitched Sequence	Birleştirilmiş Sekans
 	Stop batch queue (Esc)	Toplu kuyruğu durdur (Esc)
 	Stop Queue	Kuyruğu Durdur
-	stops	durak
+	stops	stop
 	Stretch	Esnet
 	Subfolder…	Alt Klasör…
 	Submitting Application:	Gönderen Uygulama:
