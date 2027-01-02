@@ -82,7 +82,7 @@
 	Automation documentation...	Otomasyon belgeleri...
 	Autosave every (minutes, 0 = off)	Otomatik kaydetme aralığı (dakika, 0 = kapalı)
 	Axis	Eksen
-	Back	Geri
+	Back	Arka
 	Back to the selection's properties	Seçimin özelliklerine dön
 	Backface culling	Arka yüz eleme
 	Background image...	Arka plan görseli...
@@ -99,7 +99,6 @@
 	Boolean	Mantıksal
 	Bounding box	Sınırlayıcı kutu
 	Brick wall	Tuğla duvar
-	brightness.light	Açık
 	Browse...	Göz at...
 	Cache	Önbellek
 	Camera	Kamera
@@ -160,7 +159,7 @@
 	Cube	Küp
 	Cylinder	Silindir
 	Darkening	Koyulaştırma
-	Default 3D view	Varsayılan 3B görünüm
+	Default 3D view	Varsayılan 3D görünüm
 	Default environment	Varsayılan ortam
 	Default lighting state	Varsayılan aydınlatma durumu
 	Delete and relink	Sil ve yeniden bağla
@@ -176,7 +175,7 @@
 	Displacement scale	Yer değiştirme ölçeği
 	Display	Görünüm
 	Display settings	Görünüm ayarları
-	Display UVs in 2D View	2B Görünümde UV'leri göster
+	Display UVs in 2D View	2D Görünümde UV'leri göster
 	Distribute horizontally	Yatay olarak dağıt
 	Distribute vertically	Dikey olarak dağıt
 	Division	Bölme
@@ -185,7 +184,7 @@
 	Dot product	Nokta çarpımı
 	Double-click a node to show it here	Burada göstermek için bir düğüme çift tıklayın
 	Downloaded	İndirildi
-	Draw the UV layout of the 3D view's mesh over the image	3B görünümdeki ağın UV düzenini görüntünün üzerine çiz
+	Draw the UV layout of the 3D view's mesh over the image	3D görünümdeki ağın UV düzenini görüntünün üzerine çiz
 	Duplicate selection	Seçimi çoğalt
 	Duplicate selection without link	Seçimi bağlantısız çoğalt
 	Edit function graph...	Fonksiyon grafiğini düzenle...
@@ -415,7 +414,7 @@
 	Preview size	Önizleme boyutu
 	Preview size while editing	Düzenleme sırasında önizleme boyutu
 	Previews rebuild as they come into view.	Önizlemeler görünüme girdikçe yeniden oluşturulur.
-	Previous pin	Önceki sabitleme
+	Previous pin	Önceki pin
 	Projection	Projeksiyon
 	Projects	Projeler
 	Radius scale	Yarıçap ölçeği
@@ -445,7 +444,7 @@
 	Repeat the image to check its tiling	Döşemesini kontrol etmek için görüntüyü tekrarla
 	Report a bug	Hata bildir
 	Report a bug...	Hata bildir...
-	Reset and view outputs in 3D view	Sıfırla ve çıktıları 3B görünümde görüntüle
+	Reset and view outputs in 3D view	Sıfırla ve çıktıları 3D görünümde görüntüle
 	Reset Common Parameters	Ortak Parametreleri Sıfırla
 	Reset Environment	Ortamı Sıfırla
 	Reset layout	Düzeni sıfırla
@@ -458,7 +457,7 @@
 	Reset Selected	Seçileni Sıfırla
 	Reset to default	Varsayılana sıfırla
 	Resources	Kaynaklar
-	Right-click a node parameter > Expose as graph input	Bir düğüm parametresine sağ tıklayın > Grafik girdisi olarak aç
+	Right-click a node parameter > Expose as graph input	Bir düğüm parametresine sağ tıklayın > Grafik girdisi olarak dışa aç
 	Root graph	Kök grafik
 	Rotation Angle	Döndürme Açısı
 	Roughness	Pürüzlülük
@@ -481,7 +480,7 @@
 	Save preset	Ön ayarı kaydet
 	Save Render...	Render'ı Kaydet...
 	Save settings	Ayarları kaydet
-	Saved as the default 3D view	Varsayılan 3B görünüm olarak kaydedildi
+	Saved as the default 3D view	Varsayılan 3D görünüm olarak kaydedildi
 	Scene	Sahne
 	Scene browser	Sahne gezgini
 	Scene stats	Sahne istatistikleri
@@ -504,7 +503,7 @@
 	Show a checkerboard behind transparent pixels	Saydam piksellerin arkasında dama tahtası göster
 	Show all assigned	Atananların tümünü göster
 	Show at startup	Başlangıçta göster
-	Show in the 2D view	2B görünümde göster
+	Show in the 2D view	2D görünümde göster
 	Show node thumbnails	Düğüm küçük resimlerini göster
 	Show the environment behind the mesh	Ağın arkasında ortamı göster
 	Show the image in the proportions of the graph's physical size	Görüntüyü grafiğin fiziksel boyut oranlarında göster
@@ -596,9 +595,9 @@ function	Tangent	Tanjant
 	Vertex Color	Köşe Rengi
 	Vertex tangent space	Köşe teğet uzayı
 	Vertices	Köşeler
-	View in 2D view	2B görünümde görüntüle
-	View outputs in 3D view	Çıktıları 3B görünümde görüntüle
-	View outputs in 3D view when opening a graph	Bir grafik açıldığında çıktıları 3B görünümde görüntüle
+	View in 2D view	2D görünümde görüntüle
+	View outputs in 3D view	Çıktıları 3D görünümde görüntüle
+	View outputs in 3D view when opening a graph	Bir grafik açıldığında çıktıları 3D görünümde görüntüle
 	Viewpoint	Bakış noktası
 	Views	Görünümler
 	warnings: see the Console	uyarı: Konsola bakın
